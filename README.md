@@ -33,3 +33,12 @@ Predicting gym member churn using a Decision Tree classifier to help gyms identi
 
 ## Conclusion:
 The Decision Tree model effectively predicts churn, providing actionable insights for member retention.
+
+## How to run
+
+```bash
+git clone https://github.com/Varsha-Tamilselvan/Churn-Prediction.git
+cd Churn-Prediction
+pip install -r requirements.txt
+jupyter notebook main.ipynb
+```
